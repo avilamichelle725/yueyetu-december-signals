@@ -15,8 +15,9 @@ jobs:
         run: |
           git config user.name "avilamichelle725"
           git config user.email "avilamichelle725@users.noreply.github.com"
+          git rm index.html
           git mv "2026nian-zui-hou-yi-ge-yue-yao-liu-yi-de-wen-rou-xin-hao.html" index.html
           rm -rf .github
           git add -A
           git commit -m "Rename uploaded file to index.html"
-          git push
+          git push origin HEAD:main
